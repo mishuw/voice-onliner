@@ -1,0 +1,6 @@
+websockets
+zstandard
+erlpack
+logmagix
+requests
+aiohttp
